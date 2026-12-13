@@ -1,0 +1,40 @@
+# --- Sanal Ortam ve Python ---
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.ipynb_checkpoints/
+
+# --- YOLO Egitim Ciktolari ve Veri Seti ---
+runs/
+traffic-sign-detection/
+
+# --- Buyuk Model Agirliklari ve Veri Dosyalari ---
+*.pt
+*.pth
+*.onnx
+*.tflite
+*.pb
+*.h5
+*.csv
+*.parquet
+*.zip
+*.tar.gz
+
+# --- Ortam Degiskenleri ve Gizli Anahtarlar ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# --- IDE ve Isletim Sistemi ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
